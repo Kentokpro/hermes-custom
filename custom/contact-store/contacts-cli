@@ -1,0 +1,4 @@
+#!/opt/hermes_ext/contact-store/.venv/bin/python
+"""HermesExt contacts CLI entry point. Runs as hermes_ext_app through narrow sudo rule."""
+import runpy
+runpy.run_path("/opt/hermes_ext/contact-store/contacts.py", run_name="__main__")

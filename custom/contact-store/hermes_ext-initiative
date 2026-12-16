@@ -1,0 +1,2 @@
+#!/bin/sh
+exec /opt/hermes_ext/contact-store/.venv/bin/python -B /opt/hermes_ext/contact-store/initiative_cli.py "$@"

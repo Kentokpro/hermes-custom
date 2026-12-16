@@ -1,0 +1,31 @@
+/* Scoped native slot: do not override Dashboard layout or its theme. */
+.hermes_ext-desk-link-row {
+  box-sizing: border-box;
+  flex: 0 0 auto;
+  padding: 8px 12px;
+  border-bottom: 1px solid color-mix(in srgb, currentColor 18%, transparent);
+  background: var(--background-base, #10131b);
+}
+.hermes_ext-desk-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  box-sizing: border-box;
+  min-height: 44px;
+  max-width: 100%;
+  padding: 9px 14px;
+  border: 1px solid #a68aff;
+  border-radius: 8px;
+  color: #fff;
+  background: #5932a6;
+  font: 600 14px/1.35 system-ui, sans-serif;
+  text-decoration: none;
+}
+.hermes_ext-desk-link:hover { background: #6942b8; }
+.hermes_ext-desk-link:focus-visible { outline: 3px solid #facc15; outline-offset: 3px; }
+.hermes_ext-desk-arrow { font-size: 19px; line-height: 1; }
+@media (max-width: 480px) {
+  .hermes_ext-desk-link-row { padding: 8px; }
+  .hermes_ext-desk-link { width: 100%; }
+}

@@ -1,0 +1,6 @@
+#!/bin/sh
+set -eu
+set -a
+. /etc/hermes_ext/telegram.env
+set +a
+exec /opt/hermes_ext/telegram-bridge/.venv/bin/python /opt/hermes_ext/contact-store/resolver.py "$@"

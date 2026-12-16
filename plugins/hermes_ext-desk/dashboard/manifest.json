@@ -1,0 +1,11 @@
+{
+  "name": "hermes_ext-desk",
+  "label": "Рабочее пространство Пользователь",
+  "description": "Защищённый переход в отдельное рабочее пространство HermesExt",
+  "version": "1.0.0",
+  "icon": "ArrowUpRight",
+  "tab": { "path": "/hermes_ext-desk", "hidden": true },
+  "slots": ["header-banner"],
+  "entry": "dist/index.js",
+  "css": "dist/style.css"
+}

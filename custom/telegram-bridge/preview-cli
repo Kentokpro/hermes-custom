@@ -1,0 +1,3 @@
+#!/bin/sh
+set -eu
+exec /opt/hermes_ext/telegram-bridge/.venv/bin/python /opt/hermes_ext/telegram-bridge/send_preview.py

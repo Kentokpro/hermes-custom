@@ -1,0 +1,4 @@
+name: group-address-gate
+version: 1.1.0
+description: "Suppress unaddressed messages from all senders in Telegram group -__HC_ROOM__ before model dispatch."
+author: "Local Hermes configuration"

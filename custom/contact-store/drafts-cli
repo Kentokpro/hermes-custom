@@ -1,0 +1,3 @@
+#!/bin/sh
+set -eu
+exec /opt/hermes_ext/contact-store/.venv/bin/python /opt/hermes_ext/contact-store/drafts_cli.py "$@"

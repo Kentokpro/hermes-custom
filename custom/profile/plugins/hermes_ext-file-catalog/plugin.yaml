@@ -1,0 +1,15 @@
+name: hermes_ext-file-catalog
+version: 1.0.0
+description: "Search, inspect, verify and read shared HermesExt files by stable occurrence ID across approved sources."
+author: "HermesExt"
+kind: standalone
+provides_tools:
+  - hermes_ext_file_search
+  - hermes_ext_file_info
+  - hermes_ext_file_verify
+  - hermes_ext_file_read
+  - hermes_ext_file_materialize
+  - hermes_ext_file_cleanup
+  - hermes_ext_file_conversation
+provides_hooks:
+  - transform_tool_result
